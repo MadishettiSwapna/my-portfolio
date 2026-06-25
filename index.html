@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swapna | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111827;
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 10%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:50px;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text h3{
+    margin:15px 0;
+    color:#cbd5e1;
+}
+
+.hero-text p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#38bdf8;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+.hero img{
+    width:100%;
+    max-width:320px;
+    height:auto;
+    border-radius:50%;
+    border:6px solid #38bdf8;
+    box-shadow:0 0 30px #38bdf8;
+}
+
+/* Sections */
+
+section{
+    padding:70px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+/* Cards */
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+/* Skills */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:18px;
+    text-align:center;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.skill:hover{
+    background:#38bdf8;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    margin-top:30px;
+}
+
+.hero-text h1{
+    font-size:38px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>Swapna</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<div class="hero">
+<div class="hero-text">
+<h1>Hello, I'm <span>Swapna</span></h1>
+<h3>CSE 3rd Year Student | Aspiring Software Engineer</h3>
+<p>
+Passionate Computer Science student with strong problem-solving skills.
+Interested in Web Development, Machine Learning, Artificial Intelligence,
+and Full Stack Development. Currently looking for internship opportunities
+to enhance my technical skills.
+</p>
+<a href="#" class="btn">Download Resume</a>
+</div>
+<img src="image.jpeg" alt="Profile">
+</div>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+I'm pursuing B.Tech in Computer Science Engineering.
+I enjoy building websites, solving coding problems, and developing Machine Learning projects.
+I'm continuously learning new technologies and improving my programming skills.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">C</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">SQL</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">Power BI</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Genetic Disease Prediction</h3>
+
+<p>
+Developed an ML model using Python, Scikit-Learn, PCA, and XGBoost
+to predict genetic diseases with high accuracy.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Customer Churn Prediction</h3>
+
+<p>
+Built a predictive model using Machine Learning algorithms to identify
+customers likely to leave a company.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>
+Designed and developed a responsive portfolio website using HTML and CSS.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Education</h2>
+
+<div class="card">
+
+<h3>B.Tech - Computer Science Engineering</h3>
+
+<p>3rd Year Student</p>
+
+<p>CGPA: 9.69 / 10</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<p>📧 swapnashetti936@gmail.com</p>
+
+<p>📱 +91 7989732720</p>
+
+<p>📍 Telangana, India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Swapna | Designed with ❤️ using HTML & CSS</p>
+
+</footer>
+
+</body>
+</html>
